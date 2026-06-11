@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Qur\u0027aana Afaan Oromo",
+  "description": "Beautiful, modern Quran application in Arabic and Afaan Oromo (Ethiopia). Features include dual reading modes, audio recite, Prayer Times for Ethiopian cities, Qibla compass, Tasbih and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
